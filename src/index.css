@@ -1,0 +1,1425 @@
+/* ======================================================
+   GLOBAL STYLES
+====================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f6fa;
+    color:#333;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button{
+    cursor:pointer;
+    transition:.3s;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* ======================================================
+   MAIN LAYOUT
+====================================================== */
+
+.layout{
+    display:flex;
+    min-height:100vh;
+}
+
+.content{
+    flex:1;
+    padding:30px;
+    background:#f5f6fa;
+    overflow:auto;
+}
+
+/* ======================================================
+   NAVBAR
+====================================================== */
+
+.navbar{
+    height:70px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 30px;
+    background:#1976d2;
+    color:white;
+}
+
+.navbar h1{
+    font-size:26px;
+    font-weight:bold;
+}
+
+/* ======================================================
+   SIDEBAR
+====================================================== */
+
+.sidebar{
+
+    width:240px;
+
+    background:#111827;
+
+    min-height:100vh;
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    position:sticky;
+
+    top:0;
+
+}
+
+.sidebar-title{
+
+    text-align:center;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    padding:25px 0;
+
+    border-bottom:1px solid rgba(255,255,255,.1);
+
+}
+
+.sidebar nav{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-top:15px;
+
+}
+
+.sidebar a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:15px 22px;
+
+    color:white;
+
+    transition:.3s;
+
+    font-size:16px;
+
+}
+
+.sidebar a:hover{
+
+    background:#1f2937;
+
+}
+
+.sidebar a.active{
+
+    background:#2563eb;
+
+}
+
+/* ======================================================
+   PAGE TITLES
+====================================================== */
+
+.page-title{
+
+    font-size:32px;
+
+    font-weight:bold;
+
+    margin-bottom:25px;
+
+}
+
+.section-title{
+
+    font-size:24px;
+
+    margin-bottom:20px;
+
+    color:#1e3a8a;
+
+}
+
+/* ======================================================
+   COMMON BUTTONS
+====================================================== */
+
+.add-btn{
+
+    background:#16a34a;
+
+    color:white;
+
+    padding:10px 18px;
+
+    border:none;
+
+    border-radius:6px;
+
+    font-size:15px;
+
+}
+
+.add-btn:hover{
+
+    background:#15803d;
+
+}
+
+.edit-btn{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 16px;
+
+    border-radius:5px;
+
+}
+
+.delete-btn{
+
+    background:#dc2626;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 16px;
+
+    border-radius:5px;
+
+}
+
+.view-btn{
+
+    background:#0f766e;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 16px;
+
+    border-radius:5px;
+
+}
+
+/* ======================================================
+   SEARCH BAR
+====================================================== */
+
+.search-box{
+
+    width:320px;
+
+    margin:20px 0;
+
+}
+
+/* ======================================================
+   CARD COMMON STYLE
+====================================================== */
+
+.card{
+
+    background:white;
+
+    border-radius:12px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+    padding:20px;
+
+}
+
+/* ======================================================
+   DASHBOARD
+====================================================== */
+
+.dashboard-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+    margin:30px 0;
+
+}
+
+.dashboard-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.dashboard-card h3{
+
+    color:#666;
+
+    margin-bottom:15px;
+
+    font-size:18px;
+
+}
+
+.dashboard-card h1{
+
+    color:#1976d2;
+
+    font-size:36px;
+
+    font-weight:bold;
+
+}
+
+/* ======================================================
+   RECENT EMPLOYEES
+====================================================== */
+
+.recent-employees{
+
+    background:white;
+
+    margin-top:30px;
+
+    border-radius:12px;
+
+    padding:25px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+}
+
+.recent-employees h2{
+
+    margin-bottom:20px;
+
+    color:#1e3a8a;
+
+}
+
+.recent-employees table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.recent-employees th{
+
+    background:#1976d2;
+
+    color:white;
+
+    padding:14px;
+
+    text-align:left;
+
+}
+
+.recent-employees td{
+
+    padding:14px;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+.recent-employees tr:hover{
+
+    background:#f5f5f5;
+
+}
+
+/* ======================================================
+   STATISTICS
+====================================================== */
+
+.statistics{
+
+    margin-top:30px;
+
+}
+
+.statistics h2{
+
+    color:#1e3a8a;
+
+    margin-bottom:20px;
+
+}
+
+.statistics-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+}
+
+.stat-card{
+
+    background:white;
+
+    padding:25px;
+
+    text-align:center;
+
+    border-radius:12px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+}
+
+.stat-card h3{
+
+    font-size:36px;
+
+    color:#1976d2;
+
+    margin-bottom:10px;
+
+}
+
+.stat-card p{
+
+    color:#555;
+
+    font-size:17px;
+
+}
+
+/* ======================================================
+   EMPLOYEE PAGE
+====================================================== */
+
+.employee-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+.employee-list{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:20px;
+
+    margin-top:25px;
+
+}
+
+.employee-card{
+
+    background:white;
+
+    padding:22px;
+
+    border-radius:12px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.employee-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.employee-card h2{
+
+    color:#1976d2;
+
+    margin-bottom:15px;
+
+}
+
+.employee-card p{
+
+    margin:10px 0;
+
+    color:#555;
+
+}
+
+.employee-buttons{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-top:20px;
+
+}
+
+.employee-buttons button{
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:6px;
+
+    background:#1976d2;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.employee-buttons button:hover{
+
+    background:#1257a6;
+
+}
+
+/* ======================================================
+   EMPLOYEE DETAILS
+====================================================== */
+
+.details-card{
+
+    max-width:600px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:12px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+}
+
+.details-card h2{
+
+    color:#1976d2;
+
+    margin-bottom:20px;
+
+}
+
+.details-card p{
+
+    margin:15px 0;
+
+    font-size:17px;
+
+}
+
+/* ======================================================
+   DEPARTMENT PAGE
+====================================================== */
+
+.department-list{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:20px;
+
+    margin-top:25px;
+
+}
+
+.department-card{
+
+    background:white;
+
+    padding:22px;
+
+    border-radius:12px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.department-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.department-card h2{
+
+    color:#1976d2;
+
+    margin-bottom:15px;
+
+}
+
+.department-card p{
+
+    margin:10px 0;
+
+    color:#555;
+
+}
+
+.department-buttons{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-top:20px;
+
+}
+
+.department-buttons button{
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:6px;
+
+    background:#1976d2;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.department-buttons button:hover{
+
+    background:#1257a6;
+
+}
+
+/* ======================================================
+   ATTENDANCE
+====================================================== */
+
+.attendance-list{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:20px;
+
+    margin-top:25px;
+
+}
+
+.attendance-card{
+
+    background:white;
+
+    padding:22px;
+
+    border-radius:12px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.attendance-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.attendance-card h2{
+
+    color:#1976d2;
+
+    margin-bottom:15px;
+
+}
+
+.attendance-card p{
+
+    margin:10px 0;
+
+    color:#555;
+
+}
+
+.attendance-buttons{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-top:20px;
+
+}
+
+.attendance-buttons button{
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:6px;
+
+    background:#1976d2;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.attendance-buttons button:hover{
+
+    background:#1257a6;
+
+}
+
+/* ======================================================
+   LEAVE
+====================================================== */
+
+.leave-list{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:20px;
+
+    margin-top:25px;
+
+}
+
+.leave-card{
+
+    background:white;
+
+    padding:22px;
+
+    border-radius:12px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.leave-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.leave-card h2{
+
+    color:#1976d2;
+
+    margin-bottom:15px;
+
+}
+
+.leave-card p{
+
+    margin:10px 0;
+
+    color:#555;
+
+}
+
+.leave-buttons{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-top:20px;
+
+}
+
+.leave-buttons button{
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:6px;
+
+    background:#1976d2;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.leave-buttons button:hover{
+
+    background:#1257a6;
+
+}
+
+/* ======================================================
+   REPORTS
+====================================================== */
+
+.report-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:20px;
+
+    margin-top:30px;
+
+}
+
+.report-card{
+
+    background:white;
+
+    padding:30px;
+
+    text-align:center;
+
+    border-radius:12px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+}
+
+.report-card h2{
+
+    color:#666;
+
+    margin-bottom:15px;
+
+}
+
+.report-card h1{
+
+    color:#1976d2;
+
+    font-size:40px;
+
+}
+
+/* ======================================================
+   FORMS
+====================================================== */
+
+.form{
+
+    width:100%;
+
+    max-width:550px;
+
+    margin:30px auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.form button{
+
+    height:45px;
+
+}
+
+/* ======================================================
+   VALIDATION ERROR
+====================================================== */
+
+.error{
+
+    color:#d32f2f;
+
+    font-size:14px;
+
+    margin-top:-10px;
+
+}
+
+/* ======================================================
+   PAGINATION
+====================================================== */
+
+.pagination{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:35px;
+
+}
+
+/* ======================================================
+   LOADING PAGE
+====================================================== */
+
+.loading{
+
+    height:80vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.loading h2{
+
+    color:#1976d2;
+
+}
+
+/* ======================================================
+   PAGE NOT FOUND
+====================================================== */
+
+.not-found{
+
+    height:80vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.not-found h1{
+
+    font-size:120px;
+
+    color:#1976d2;
+
+}
+
+.not-found h2{
+
+    color:#555;
+
+}
+
+.not-found button{
+
+    padding:12px 22px;
+
+    border:none;
+
+    border-radius:6px;
+
+    background:#1976d2;
+
+    color:white;
+
+}
+
+/* ======================================================
+   CHARTS
+====================================================== */
+
+.chart-container{
+
+    background:white;
+
+    padding:20px;
+
+    margin-top:30px;
+
+    border-radius:12px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+}
+
+/* ======================================================
+   MISC
+====================================================== */
+
+.text-center{
+
+    text-align:center;
+
+}
+
+.mt-20{
+
+    margin-top:20px;
+
+}
+
+.mt-30{
+
+    margin-top:30px;
+
+}
+
+.mb-20{
+
+    margin-bottom:20px;
+
+}
+
+.shadow{
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+}
+
+/* ======================================================
+   LOGIN PAGE
+====================================================== */
+
+.login-container{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#f5f6fa;
+
+    padding:20px;
+
+}
+
+.login-box{
+
+    width:100%;
+
+    max-width:420px;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:12px;
+
+    box-shadow:0 2px 15px rgba(0,0,0,.12);
+
+}
+
+.login-box h1{
+
+    text-align:center;
+
+    color:#1976d2;
+
+    margin-bottom:30px;
+
+}
+
+.login-box button{
+
+    width:100%;
+
+    margin-top:20px;
+
+}
+
+/* ======================================================
+   PROFILE
+====================================================== */
+
+.profile-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:30px;
+
+}
+
+.profile-card{
+
+    width:100%;
+
+    max-width:500px;
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 2px 12px rgba(0,0,0,.08);
+
+}
+
+.profile-card img{
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:50%;
+
+    margin:0 auto 20px;
+
+}
+
+.profile-card h2{
+
+    color:#1976d2;
+
+    margin-bottom:15px;
+
+}
+
+.profile-card p{
+
+    margin:12px 0;
+
+    color:#555;
+
+}
+
+/* ======================================================
+   TABLE RESPONSIVE
+====================================================== */
+
+.table-wrapper{
+
+    overflow-x:auto;
+
+}
+
+/* ======================================================
+   SCROLLBAR
+====================================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ececec;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#1976d2;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#1257a6;
+
+}
+
+/* ======================================================
+   RESPONSIVE
+====================================================== */
+
+@media(max-width:1200px){
+
+.dashboard-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.statistics-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.employee-list,
+
+.department-list,
+
+.attendance-list,
+
+.leave-list,
+
+.report-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:900px){
+
+.layout{
+
+flex-direction:column;
+
+}
+
+.sidebar{
+
+width:100%;
+
+min-height:auto;
+
+position:relative;
+
+}
+
+.content{
+
+padding:20px;
+
+}
+
+.employee-header{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+.search-box{
+
+width:100%;
+
+}
+
+.details-card{
+
+max-width:100%;
+
+}
+
+.form{
+
+max-width:100%;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.dashboard-grid,
+
+.statistics-grid,
+
+.employee-list,
+
+.department-list,
+
+.attendance-list,
+
+.leave-list,
+
+.report-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.navbar{
+
+padding:0 15px;
+
+}
+
+.navbar h1{
+
+font-size:20px;
+
+}
+
+.sidebar a{
+
+padding:14px 18px;
+
+}
+
+.dashboard-card h1{
+
+font-size:30px;
+
+}
+
+.report-card h1{
+
+font-size:30px;
+
+}
+
+.stat-card h3{
+
+font-size:30px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.content{
+
+padding:15px;
+
+}
+
+.page-title{
+
+font-size:26px;
+
+}
+
+.section-title{
+
+font-size:20px;
+
+}
+
+.login-box{
+
+padding:25px;
+
+}
+
+.details-card{
+
+padding:20px;
+
+}
+
+.employee-buttons,
+
+.department-buttons,
+
+.attendance-buttons,
+
+.leave-buttons{
+
+flex-direction:column;
+
+}
+
+.employee-buttons button,
+
+.department-buttons button,
+
+.attendance-buttons button,
+
+.leave-buttons button{
+
+width:100%;
+
+}
+
+.profile-card{
+
+padding:20px;
+
+}
+
+}
